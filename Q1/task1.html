@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML page with three styled sections</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .internal-section{
+            color: darkblue;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <section style="color: red; font-family: sans-serif;">
+        <h2>Inline section</h2>
+        <p>This is the section where inline css styling is used.</p>
+    </section>
+    <section class="internal-section"> 
+        <h2>internal section</h2>
+        <p>Section where internal css styling is used.</p>
+    </section>
+    <section class="external-section">
+        <h2>External Section</h2>
+        <p>This the section where external css styling is used.</p>
+    </section>
+</body>
+</html>

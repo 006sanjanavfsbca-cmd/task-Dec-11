@@ -1,0 +1,19 @@
+#card{
+    border: solid black 1px;
+    padding: 20px;
+}
+
+h2{
+    font-size: 28px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+p{
+    font-size: 14px;
+    color: gray;
+}
+
+.language{
+    display: flex;
+    flex-direction: row;
+}

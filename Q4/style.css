@@ -1,0 +1,21 @@
+.main-container {
+    font-family: sans-serif;
+    text-align: center;
+    padding: 20px;
+    background-color: azure;
+}
+
+.container-title{
+    color: brown;
+    letter-spacing: -0.01px;
+}
+
+.container-subtitle{
+    color: chocolate;
+    line-height: 28px;
+}
+
+.container-body{
+    font-size: 16px;
+    text-align: left;
+}
